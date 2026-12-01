@@ -1,5 +1,10 @@
 # Change log
 
+## Unreleased
+
+- Update Rector configuration.
+- Update `composer.json`.
+
 ## 4.3.0 - 2026-10-29
 
 - **BC Break!**: Require PHP 8.4.
