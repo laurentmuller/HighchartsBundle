@@ -1,5 +1,9 @@
 # Change log
 
+## Unreleased
+
+- Update documentation for `ChartExpression`.
+
 ## 4.3.1 - 2026-02-12
 
 - Add the static `function(string)` to the `ChartExpression` class.

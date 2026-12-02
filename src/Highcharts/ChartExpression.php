@@ -45,14 +45,14 @@ readonly class ChartExpression implements \Stringable
      * </pre>
      * Will create the following expression:
      * <pre>
-     *      ChartExpression::function('function() {location.href = this.url;}');
+     *      ChartExpression::instance('function() {location.href = this.url;}');
      *  </pre>
      *
      * @param string $body the body code to include in the function
      */
     public static function function(string $body): self
     {
-        return new self(\sprintf('function() {%s}', $body));
+        return self::instance(\sprintf('function() {%s}', $body));
     }
 
     public function getExpression(): string
