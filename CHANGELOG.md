@@ -1,6 +1,6 @@
 # Change log
 
-##  4.3.1 - 2026-02-12
+## 4.3.1 - 2026-02-12
 
 - Add the static `function(string)` to the `ChartExpression` class.
 - Update Rector configuration.
