@@ -34,6 +34,15 @@ final class ChartExpressionTest extends TestCase
         self::assertStringContainsString($expected, $actual);
     }
 
+    public function testFunctionExpression(): void
+    {
+        $script = 'location.href = this.url;';
+        $expression = ChartExpression::function($script);
+        $expected = 'function() {location.href = this.url;}';
+        $actual = $expression->getExpression();
+        self::assertSame($expected, $actual);
+    }
+
     public function testInstance(): void
     {
         $script = 'function() {location.href = this.url;}';

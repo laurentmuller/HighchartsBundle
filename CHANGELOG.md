@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Add the static `function(string)` to the `ChartExpression` class.
 - Update Rector configuration.
 - Update `composer.json`.
 

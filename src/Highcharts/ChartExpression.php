@@ -36,6 +36,25 @@ readonly class ChartExpression implements \Stringable
         return $this->expression;
     }
 
+    /**
+     * Create a chart expression for the given body function.
+     *
+     * This method wraps the body of the code in a function. As example:
+     * <pre>
+     *     ChartExpression::function('location.href = this.url;');
+     * </pre>
+     * Will create the following expression:
+     * <pre>
+     *      ChartExpression::function('function() {location.href = this.url;}');
+     *  </pre>
+     *
+     * @param string $body the body code to include in the function
+     */
+    public static function function(string $body): self
+    {
+        return new self(\sprintf('function() {%s}', $body));
+    }
+
     public function getExpression(): string
     {
         return $this->expression;
